@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Docker / Local DB
+pgdata/
+*.db
+*.sqlite3
+
+# IDEs & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Private call recordings & customer transcripts (never commit real PII/audio)
+Aangan_Capital_LAP_Submission/01_Call_Recordings/*.mp3
+Aangan_Capital_LAP_Submission/02_Transcripts/*.txt
